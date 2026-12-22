@@ -17,7 +17,7 @@ CSS_VER = "20261129e"
 GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-XP3WV4L9WF"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XP3WV4L9WF');</script>"""
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("2027年の予定", "/schedule/2027/"), ("行事の案内", "/events/")]
-SECTION_NAME = {"schedule": ("スケジュール", None), "events": ("行事の案内", "/events/")}
+SECTION_NAME = {"schedule": ("スケジュール", None), "events": ("行事の案内", "/events/"), "history": ("歴史", "/history/"), "aircraft": ("歴代の機体", "/aircraft/")}
 
 def esc(s): return html.escape(s, quote=True)
 def strip(s): return re.sub(r"<[^>]+>", "", s).strip()
